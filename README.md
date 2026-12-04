@@ -16,3 +16,6 @@
 ![](https://github.com/muhammadraffi8611-cloud/tugas-uts/blob/main/mockup/Screenshot%202026-12-04%20140327.png)
 ## Lihat buku dipinjam
 ![](https://github.com/muhammadraffi8611-cloud/tugas-uts/blob/main/mockup/Screenshot%202026-12-04%20140342.png)
+
+# Output
+![](https://github.com/muhammadraffi8611-cloud/tugas-uts/blob/main/Screenshot%202026-12-03%20093112.png)
