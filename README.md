@@ -5,3 +5,6 @@
 
 # Use Case
 ![](https://github.com/muhammadraffi8611-cloud/tugas-uts/blob/main/UAS%20Perpustakaan%20Use%20Case.png)
+
+# Mock UP
+[Link mock Up figma](https://www.figma.com/design/P9dWYI208ovGI6Hzl7YG2C/Untitled?node-id=0-1&t=a0sBXUQrgMJA6cad-1)
